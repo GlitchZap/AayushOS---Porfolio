@@ -6,7 +6,7 @@ export const experience: Experience[] = [
   {
     id: 'infosys',
     organization: 'Infosys',
-    role: 'iOS Product Intern',
+    role: 'iOS Developer Intern',
     kind: 'Internship',
     location: 'Mysore, India',
     period: 'March–April 2026',

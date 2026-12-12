@@ -6,7 +6,7 @@ export const site = {
   url: 'https://aayushkumar-one.vercel.app',
   title: 'Aayush Kumar | Software Engineer & Product Builder',
   description:
-    'Final-year CSE student at SRMIST (CGPA 9.41) building iOS apps, AI tools and full-stack products. Infosys iOS Product Intern, ParentBud on the App Store.',
+    'Final-year CSE student at SRMIST (CGPA 9.41) building iOS apps, AI tools and full-stack products. Infosys iOS Developer Intern, ParentBud on the App Store.',
   /** Path under /public, e.g. '/resume/Aayush-Kumar-Resume.pdf'. Empty shows a placeholder. */
   resumePdf: '/resume/Aayush-Kumar-Resume.pdf',
   /**

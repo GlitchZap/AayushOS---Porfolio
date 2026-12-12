@@ -22,7 +22,7 @@ export const personal = {
   location: 'India',
   /** Used by the resume and Recruiter View. Built only from facts elsewhere in this folder. */
   summary:
-    `Final-year Computer Science Engineering student at ${education.short} with a ${education.cgpa} CGPA. iOS Product Intern at Infosys, sole engineer on a production website for Navdeep Shipping, and one of three developers of ParentBud, now on the App Store. Builds AI tools, IoT systems and containerized backends alongside.`,
+    `Final-year Computer Science Engineering student at ${education.short} with a ${education.cgpa} CGPA. iOS Developer Intern at Infosys, sole engineer on a production website for Navdeep Shipping, and one of three developers of ParentBud, now on the App Store. Builds AI tools, IoT systems and containerized backends alongside.`,
 
   photo: {
     src: '/images/aayush-720.webp',
@@ -66,7 +66,7 @@ export const personal = {
     { year: '2023', text: 'Started B.Tech Computer Science Engineering at SRMIST.' },
     { year: '2024', text: 'Explored software development, AI/ML, and technical projects.' },
     { year: '2025', text: 'Frontend Developer Intern at Navdeep Shipping, then joined the Apple × SRM × Infosys iOS Student Developer Program.' },
-    { year: '2026', text: 'iOS Product Intern at Infosys Mysore; ParentBud published on the App Store.' },
+    { year: '2026', text: 'iOS Developer Intern at Infosys Mysore; ParentBud published on the App Store.' },
     { year: '2027', text: 'Expected graduation.' },
   ],
 } as const
