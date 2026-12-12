@@ -8,3 +8,9 @@ dist-ssr
 .claude/
 .impeccable/
 CLAUDE.md
+
+# walkthrough build output (frames and renders)
+walkthrough/work/
+walkthrough/out/
+tsconfig.tsbuildinfo
+__pycache__/
