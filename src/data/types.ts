@@ -83,6 +83,7 @@ export type TechCategory =
   | 'Cloud and DevOps'
   | 'Embedded and IoT'
   | 'Tools and Testing'
+  | 'Soft Skills and Others'
 
 export interface Tech {
   id: string

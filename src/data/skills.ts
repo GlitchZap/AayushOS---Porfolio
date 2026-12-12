@@ -10,6 +10,7 @@ export const techCategories: TechCategory[] = [
   'Cloud and DevOps',
   'Embedded and IoT',
   'Tools and Testing',
+  'Soft Skills and Others',
 ]
 
 // One registry for every technology shown anywhere. Entries with no category
@@ -55,6 +56,8 @@ export const tech: Tech[] = [
   { id: 'rag', name: 'RAG', categories: ['AI and ML'], description: 'Retrieval-augmented generation: grounding model answers in your own documents.', icon: 'file-search' },
   { id: 'groq', name: 'Groq API', categories: ['AI and ML'], description: 'Hosted inference for open-source LLMs.', icon: 'cpu' },
   { id: 'ollama', name: 'Ollama', categories: ['AI and ML'], description: 'Runs open-source LLMs locally.', icon: 'siOllama' },
+  { id: 'claude-code', name: 'Claude Code', categories: ['AI and ML'], description: 'An AI coding agent I use to plan, build and review code from the terminal.', icon: 'siClaudecode' },
+  { id: 'chatgpt', name: 'ChatGPT', categories: ['AI and ML'], description: 'A general AI assistant I use for research, drafting and debugging.', icon: 'message-square' },
 
   { id: 'aws', name: 'AWS', categories: ['Cloud and DevOps'], description: "Amazon's cloud computing platform.", icon: 'cloud' },
   { id: 'ec2', name: 'EC2', categories: ['Cloud and DevOps'], description: 'Resizable virtual servers on AWS.', icon: 'server' },
@@ -77,6 +80,13 @@ export const tech: Tech[] = [
 
   { id: 'pytest', name: 'pytest', categories: ['Tools and Testing'], description: 'Unit testing for Python.', icon: 'siPytest' },
   { id: 'playwright', name: 'Playwright', categories: ['Tools and Testing'], description: 'End-to-end browser testing.', icon: 'test-tube' },
+
+  { id: 'leadership', name: 'Leadership', categories: ['Soft Skills and Others'], description: 'Taking ownership of a team goal and keeping people moving toward it.', icon: 'users' },
+  { id: 'ui-ux', name: 'UI/UX design (Figma)', categories: ['Soft Skills and Others'], description: 'Designing flows and interfaces in Figma before writing code.', icon: 'pen-tool' },
+  { id: 'critical-thinking', name: 'Critical thinking', categories: ['Soft Skills and Others'], description: 'Questioning assumptions and weighing trade-offs before deciding.', icon: 'lightbulb' },
+  { id: 'problem-solving', name: 'Problem solving', categories: ['Soft Skills and Others'], description: 'Breaking a messy problem into parts small enough to fix.', icon: 'puzzle' },
+  { id: 'communication', name: 'Communication', categories: ['Soft Skills and Others'], description: 'Explaining technical work clearly to technical and non-technical people.', icon: 'message-square' },
+  { id: 'teamwork', name: 'Teamwork', categories: ['Soft Skills and Others'], description: 'Working well in small teams, from hackathons to group projects.', icon: 'handshake' },
 
   // Project-specific, outside the explorer.
   { id: 'ios-dev', name: 'iOS Development', categories: [], description: 'Building native apps for iPhone.', icon: 'siApple' },

@@ -82,7 +82,7 @@ export function MenuBar({ openSelected }: { openSelected: (() => void) | null })
       className: 'hidden min-[900px]:block',
       items: [
         { label: 'About Me', action: () => win.open('about') },
-        { label: 'Tech Stack', action: () => win.open('tech') },
+        { label: 'Skills', action: () => win.open('tech') },
         { label: 'Achievements', action: () => win.open('achievements') },
         { label: 'Resume', action: () => win.open('resume') },
       ],

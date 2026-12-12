@@ -44,7 +44,7 @@ export const apps: Record<AppId, AppMeta> = {
   projects: { id: 'projects', title: 'Projects', size: [900, 620], min: [420, 380], inDock: true, blurb: 'Featured work, led by ParentBud', keywords: 'work portfolio showcase case study' },
   project: { id: 'project', title: 'Project', size: [920, 660], min: [420, 380], inDock: false, blurb: 'Project case study', keywords: 'case study' },
   experience: { id: 'experience', title: 'Experience', size: [780, 600], min: [420, 360], inDock: true, blurb: 'Infosys internship and the Apple iOS program', keywords: 'work internship job infosys apple program' },
-  tech: { id: 'tech', title: 'Tech Stack', size: [920, 600], min: [460, 380], inDock: true, blurb: 'Technologies and where I used them', keywords: 'skills technologies languages tools stack' },
+  tech: { id: 'tech', title: 'Skills', size: [920, 600], min: [460, 380], inDock: true, blurb: 'Technical and soft skills, and where I used them', keywords: 'skills soft leadership technologies languages tools stack' },
   achievements: { id: 'achievements', title: 'Achievements', size: [860, 600], min: [420, 360], inDock: true, blurb: 'Awards, leadership and certifications', keywords: 'awards hackathon certificates certifications' },
   resume: { id: 'resume', title: 'Resume', size: [760, 700], min: [420, 400], inDock: true, blurb: 'Read or download my resume', keywords: 'cv pdf download' },
   terminal: { id: 'terminal', title: 'Terminal', size: [680, 430], min: [380, 240], inDock: true, blurb: 'Explore the portfolio by command', keywords: 'shell command line console' },

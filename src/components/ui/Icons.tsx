@@ -28,6 +28,10 @@ import {
   Trophy,
   Workflow,
   Zap,
+  Users,
+  Puzzle,
+  MessageSquare,
+  Handshake,
   type LucideIcon,
 } from 'lucide-react'
 import {
@@ -59,6 +63,7 @@ import {
   siSupabase,
   siSwift,
   siXcode,
+  siClaudecode,
   siTypescript,
   siGnubash,
   siTailwindcss,
@@ -208,13 +213,13 @@ const brand: Record<string, { path: string; title: string }> = {
   siApple, siC, siCplusplus, siCss, siDocker, siEspressif, siFastapi, siFigma, siFirebase, siFlask, siGit, siGithub,
   siGoogle, siGooglegemini, siHtml5, siJavascript, siJenkins, siJira, siMysql, siNotion, siOpenjdk, siPostgresql,
   siPython, siRaspberrypi, siReact, siSupabase, siSwift, siXcode, siTypescript, siGnubash, siTailwindcss, siScikitlearn,
-  siTensorflow, siPandas, siNumpy, siOllama, siKubernetes, siLinux, siPytest,
+  siTensorflow, siPandas, siNumpy, siOllama, siClaudecode, siKubernetes, siLinux, siPytest,
 }
 const fallback: Record<string, LucideIcon> = {
   database: Database, network: Network, smartphone: Smartphone, layers: Layers, layout: Layout, cloud: Cloud,
   server: Server, box: Box, zap: Zap, activity: Activity, workflow: Workflow, repeat: Repeat, 'heart-pulse': HeartPulse,
   'pen-tool': PenTool, lightbulb: Lightbulb, brain: Brain, sparkles: Sparkles, 'file-search': FileSearch, cpu: Cpu,
-  'test-tube': TestTube,
+  'test-tube': TestTube, users: Users, puzzle: Puzzle, 'message-square': MessageSquare, handshake: Handshake,
 }
 
 export function TechIcon({ icon, size = 20, className = '' }: { icon: string; size?: number; className?: string }) {

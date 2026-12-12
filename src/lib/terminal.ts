@@ -158,7 +158,7 @@ export function runCommand(input: string, now = new Date()): CommandResult {
       return { lines: [l(`Opening ${args[0].toLowerCase()}`, 'success')], action: { type: 'open', app: target } }
     }
     case 'ls':
-      return { lines: [l('About Me   Projects   Experience   Tech Stack   Achievements   Resume   Contact   Terminal')] }
+      return { lines: [l('About Me   Projects   Experience   Skills   Achievements   Resume   Contact   Terminal')] }
     case 'date':
       return { lines: [l(formatDate(now))] }
     case 'clear':
