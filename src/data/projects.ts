@@ -188,6 +188,8 @@ export const projects: Project[] = [
     overview:
       'As a Frontend Developer Intern at Navdeep Shipping & Container Yard, I built the Mega Marine Container Terminals website on my own. It is the production website the client’s business runs on today.',
     problem: 'A logistics business needed its requirements turned into a production website.',
+    solution:
+      'A React, TypeScript and Tailwind CSS website, taken from requirements to deployment by one engineer, that the client’s business runs on today.',
     role: 'Sole engineer: design, development, testing, debugging and deployment.',
     tech: ['react', 'typescript', 'tailwind'],
     features: [
@@ -217,6 +219,7 @@ export const projects: Project[] = [
       'OnBoardX processes live sensor data (acceleration, velocity, GPS) from ESP32 and Raspberry Pi devices for real-time vehicle tracking, and uses machine learning to flag abnormal driving.',
     problem: 'Telematics hardware for vehicles is usually expensive and closed.',
     solution: 'A low-cost dongle built from ESP32 and Raspberry Pi hardware, with a FastAPI backend, ML-based alerts and a live dashboard.',
+    role: 'Backend and machine learning: the FastAPI service for live sensor data and the abnormal-driving model.',
     tech: ['esp32', 'raspberrypi', 'python', 'fastapi', 'flask', 'scikit-learn', 'firebase', 'react'],
     features: [
       { title: 'Live telemetry', body: 'Acceleration, velocity and GPS streamed from the devices.' },
@@ -259,6 +262,7 @@ export const projects: Project[] = [
       'Local Biz Sales Agent is an agent skill for prospecting. It finds local businesses that have no website, checks they are real, researches contacts and competitors, scores each lead, drafts outreach, and keeps the pipeline in a seven-sheet Excel workbook.',
     problem: 'Finding small businesses that need a website, and keeping track of outreach to them, is slow manual work.',
     solution: 'Package the whole workflow as a skill any coding agent can run, with a small Python CLI that maintains the CRM.',
+    role: 'Author: wrote the skill and its Python CRM tooling, released under the MIT licence.',
     tech: ['python', 'llm'],
     features: [
       { title: 'Find and verify', body: 'Local businesses without websites, in any city or country.' },
@@ -288,6 +292,7 @@ export const projects: Project[] = [
       'NeuroSenseAI fuses two signals: voice features (MFCC, jitter, shimmer) through an LSTM, and spiral-drawing images through a MobileNetV2 CNN. The model is served through a FastAPI backend.',
     problem: 'Screening signals for Parkinson’s show up in more than one place, and a single-signal model sees only part of the picture.',
     solution: 'Fuse a voice model and a drawing model into one multimodal prediction.',
+    role: 'Developed the deep learning model and the FastAPI backend that serves it.',
     tech: ['python', 'tensorflow', 'ml', 'fastapi'],
     features: [
       { title: 'Voice model', body: 'LSTM over MFCC, jitter and shimmer features.' },
